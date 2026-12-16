@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pxd-world"
+version = "0.3.0"
+description = "PxD-World: True Variational Self-Consistent Multipole Potential (PxD-SCF-v1) + O(3)-Equivariant Susceptibility Supply-Demand Geometry (PxD-SADL), Wannier-EPW Superconductivity, and Polar Dielectrics"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Xin Chen", email = "<HPC_USER>@iat.cn" }]
+dependencies = [
+  "ase>=3.22",
+  "e3nn>=0.5.1",
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "torch>=2.2",
+]
+
+[project.optional-dependencies]
+dielectric = [
+  "phonopy>=2.30",
+  "pyyaml>=6",
+  "spglib>=2.5",
+  "pyarrow>=17",
+  "requests>=2.31",
+  "psutil>=5.9",
+]
+full = [
+  "vesin>=0.4",
+  "omegaconf>=2.3",
+  "torch-geometric>=2.5",
+  # Production EqV3 + EdenGNN checkpoints additionally require upstream `fairchem-core` and `edengnn`
+  # installed from their respective repositories / wheels.
+]
+dev = [
+  "pytest>=7.4",
+  "phonopy>=2.30",
+  "pyyaml>=6",
+  "spglib>=2.5",
+]
+
+[project.urls]
+Homepage = "https://github.com/klsk007/PxD-World"
+Repository = "https://github.com/klsk007/PxD-World"
+
+[project.scripts]
+pxd-world-train = "pxd_epc.cli:train_main"
+pxd-world-predict = "pxd_epc.cli:predict_main"
+pxd-world-epw = "pxd_epc.cli:epw_main"
+pxd-epc-train = "pxd_epc.cli:train_main"
+pxd-epc-predict = "pxd_epc.cli:predict_main"
+pxd-epw = "pxd_epc.cli:epw_main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

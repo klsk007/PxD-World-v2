@@ -1,0 +1,31 @@
+{
+  "checkpoint_sha256": "fdd20fa67183ee2a3ca4049de168ec237d79227e82446ddf680ce3ddbbce7b7a",
+  "n_grids": 2,
+  "tolerance": 1e-11,
+  "protocol": "Repeat the root in FP64 from FP32 trial features with FP64 analytical moments. Check mp-1224584, all retries and any cell taking at least 80 iterations.",
+  "max_abs_difference_pp": 1.9843396259489055e-08,
+  "cases": [
+    {
+      "material_id": "mp-1224584",
+      "arm": "pert",
+      "scf_iters": 11,
+      "residual_rms": 3.116202513319711e-12,
+      "erho_pct": 0.5783403317730054,
+      "benchmark_erho_pct": 0.5783403371900374,
+      "abs_difference_pp": 5.4170320451518705e-09,
+      "parity_max_abs_e_A3": 7.216449660063518e-16,
+      "abs_charge_e": 1.0206724354588914e-11
+    },
+    {
+      "material_id": "mp-1224584",
+      "arm": "ref",
+      "scf_iters": 10,
+      "residual_rms": 8.281247888061329e-12,
+      "erho_pct": 0.569958480457596,
+      "benchmark_erho_pct": 0.5699585003009923,
+      "abs_difference_pp": 1.9843396259489055e-08,
+      "parity_max_abs_e_A3": 7.91033905045424e-16,
+      "abs_charge_e": 5.0104828222937876e-11
+    }
+  ]
+}

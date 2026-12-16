@@ -1,0 +1,29 @@
+{
+  "v20_sha256": "784cf1b56cfe4bd5fed5859a2754565b01e76015ed8f286c8acb3e5a51c8fbb1",
+  "backbone_sha256": "1c4b9139c1a14094ed724c3addd584ce07afaf0032e1ec77490d2c60ed8b8a2b",
+  "strict_constructor_and_in_place_reload": true,
+  "matched_tensors": {
+    "bridge": 235,
+    "decoder": 5,
+    "scf_layer": 22,
+    "epc_head": 12,
+    "potcar_ref": 1
+  },
+  "bitwise_same_validation_and_training_prefix_epochs": 16,
+  "cache_structures": 1616,
+  "cache_total_atoms": 24468,
+  "dtype": "bfloat16",
+  "x_even": [
+    "N",
+    7,
+    128,
+    25
+  ],
+  "x_odd": [
+    "N",
+    7,
+    128,
+    24
+  ],
+  "all_finite": true
+}

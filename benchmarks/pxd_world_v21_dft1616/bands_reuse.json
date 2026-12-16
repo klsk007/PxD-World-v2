@@ -1,0 +1,21 @@
+{
+  "source": "/path/to/hpc_home/running/PxD_EPC/pxd_world_v2_dft1616",
+  "bands_sha256": "0c7764b983912a53c9c6d9d2af1e49b6957a0bf3819affa754ff2546cfebd270",
+  "cases": [
+    "mp-1009831",
+    "mp-1062805",
+    "mp-978489",
+    "mp-10733",
+    "mp-1080202",
+    "mp-631512",
+    "mp-761111",
+    "mp-13067",
+    "mp-1220374",
+    "mp-7917"
+  ],
+  "verified_models": [
+    "atomic",
+    "edengnn",
+    "pxd_dft1616"
+  ]
+}
